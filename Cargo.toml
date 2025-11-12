@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = [
+    "app1",
+    "app2",
+    "core", "core-derive",
+]

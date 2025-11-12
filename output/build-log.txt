@@ -1,0 +1,9 @@
+       Fresh unicode-ident v1.0.22
+       Fresh proc-macro2 v1.0.103
+       Fresh quote v1.0.42
+       Fresh syn v2.0.110
+       Fresh core-derive v0.1.0 (/home/lucas/poc/poc-rust-shared/core-derive)
+       Fresh core v0.1.0 (/home/lucas/poc/poc-rust-shared/core)
+       Fresh app1 v0.1.0 (/home/lucas/poc/poc-rust-shared/app1)
+       Fresh app2 v0.1.0 (/home/lucas/poc/poc-rust-shared/app2)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.03s
